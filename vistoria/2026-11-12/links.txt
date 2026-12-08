@@ -1,0 +1,55 @@
+og:image [
+  'https://www.vitalitisolucoes.com.br/assets/favicon-512.png',
+  '512',
+  '512',
+  'https://www.vitalitisolucoes.com.br/assets/favicon-512.png'
+]
+OK  200 https://www.vitalitisolucoes.com.br/
+OK  200 https://wa.me/5562992062304?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20a%20Vitaliti.
+OK  200 https://www.vitalitisolucoes.com.br/Gerenciamento.dc.html
+XX  erro apiRequestContext.get: Timeout 20000ms exceeded. https://instagram.com/vitalitisolucoes
+OK  200 https://wa.me/5562992062304
+OK  200 https://www.vitalitisolucoes.com.br/support.js
+OK  200 https://unpkg.com/react@18.3.1/umd/react.production.min.js
+OK  200 https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js
+OK  200 https://www.vitalitisolucoes.com.br/_vercel/insights/script.js
+OK  200 https://www.vitalitisolucoes.com.br/_vercel/speed-insights/script.js
+OK  200 https://www.vitalitisolucoes.com.br/assets/favicon-32.png
+OK  200 https://www.vitalitisolucoes.com.br/assets/favicon-512.png
+OK  200 https://www.vitalitisolucoes.com.br/assets/apple-touch-icon.png
+XX  404 https://fonts.googleapis.com/
+XX  404 https://fonts.gstatic.com/
+OK  200 https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap
+OK  200 https://unpkg.com/lucide@latest/dist/umd/lucide.min.js
+OK  200 https://www.vitalitisolucoes.com.br/vitaliti-config.js
+OK  200 https://www.vitalitisolucoes.com.br/vendor/supabase-js.min.js
+OK  200 https://www.vitalitisolucoes.com.br/vitaliti-store.js
+OK  200 https://www.vitalitisolucoes.com.br/assets/logo-vitaliti-light.png
+OK  200 https://www.vitalitisolucoes.com.br/assets/cftv-intelbras.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/sobre-tecnico.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-cea.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-bluefit.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-passeio-aguas.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-new-york-square.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-crcgo.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-stockcar.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-clube-prive.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-virta.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-reserva35.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-zetta.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-organiq.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-clinica-morada.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-solidy.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-metrobus.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-carne-de-sol.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-riquinho-store.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-fish-sushi.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-emerald-boutique.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-escola-criativa.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/cliente-virginia-arruda.jpg
+OK  200 https://www.vitalitisolucoes.com.br/assets/logo-vitaliti-white-clean.png
+OK  200 https://www.vitalitisolucoes.com.br/robots.txt
+OK  200 https://www.vitalitisolucoes.com.br/sitemap.xml
+XX  404 https://www.vitalitisolucoes.com.br/favicon.ico
+XX  404 https://www.vitalitisolucoes.com.br/512
+--- falhas ao carregar a página: []
