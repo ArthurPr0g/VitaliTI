@@ -1,0 +1,11 @@
+{
+  "name": "vitaliti-testes",
+  "private": true,
+  "description": "Testes automáticos do site da VitaliTI (Playwright). Rodar dentro de tests/: npm install && npx playwright test",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}
