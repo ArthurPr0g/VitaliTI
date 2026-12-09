@@ -1,0 +1,88 @@
+
+Running 52 tests using 12 workers
+
+  -   2 [webkit-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 320px
+  -   4 [webkit-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 360px
+  -   6 [webkit-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 390px
+  -   8 [webkit-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 768px
+  -  10 [webkit-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 1440px
+  -   9 [chromium-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 320px
+  -  15 [webkit-computador] › cortes.spec.ts:38:7 › Caça-cortes › tela carregando (dados segurados) em 390px
+  -  16 [chromium-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 360px
+  -  11 [webkit-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 320px
+  -  17 [chromium-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 390px
+  -  18 [webkit-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 360px
+  -  20 [chromium-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 768px
+  -  22 [webkit-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 390px
+  -  23 [chromium-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 1440px
+  -  24 [webkit-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 768px
+  -  25 [chromium-celular] › cortes.spec.ts:38:7 › Caça-cortes › tela carregando (dados segurados) em 390px
+  -  26 [webkit-celular] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 1440px
+  -  27 [webkit-celular] › cortes.spec.ts:38:7 › Caça-cortes › tela carregando (dados segurados) em 390px
+  ok 19 [chromium-computador] › carrossel-clientes.spec.ts:28:7 › Carrossel de clientes › todas as fotos dos cartões carregam (1.9s)
+  ok  7 [chromium-celular] › carrossel-clientes.spec.ts:28:7 › Carrossel de clientes › todas as fotos dos cartões carregam (2.0s)
+faixa=14380px soma=14380px cartoes=40 tela=1280px
+  ok 28 [chromium-computador] › carrossel-clientes.spec.ts:38:7 › Carrossel de clientes › a faixa tem a largura da soma dos cartões (não a das fotos) (1.2s)
+  x  12 [chromium-computador] › basico.spec.ts:6:5 › a página inicial abre sem erro no console (3.1s)
+  ok  5 [chromium-celular] › basico.spec.ts:6:5 › a página inicial abre sem erro no console (3.4s)
+faixa=13634px soma=13634px cartoes=40 tela=412px
+  ok 29 [chromium-celular] › carrossel-clientes.spec.ts:38:7 › Carrossel de clientes › a faixa tem a largura da soma dos cartões (não a das fotos) (1.7s)
+  ok 14 [webkit-computador] › carrossel-clientes.spec.ts:28:7 › Carrossel de clientes › todas as fotos dos cartões carregam (4.5s)
+cobertura mínima: 94%; vazios: nenhum
+  ok 30 [chromium-computador] › carrossel-clientes.spec.ts:71:7 › Carrossel de clientes › sempre há cartões na tela em toda a volta da animação (1.0s)
+  ok 21 [webkit-celular] › carrossel-clientes.spec.ts:28:7 › Carrossel de clientes › todas as fotos dos cartões carregam (4.6s)
+  ok 31 [chromium-celular] › basico.spec.ts:18:5 › os links do menu levam a seções que existem (1.4s)
+cobertura mínima: 93%; vazios: nenhum
+  ok 32 [chromium-celular] › carrossel-clientes.spec.ts:71:7 › Carrossel de clientes › sempre há cartões na tela em toda a volta da animação (1.2s)
+  ok 13 [chromium-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 320px (5.3s)
+  ok  1 [webkit-computador] › basico.spec.ts:6:5 › a página inicial abre sem erro no console (5.7s)
+  ok  3 [webkit-celular] › basico.spec.ts:6:5 › a página inicial abre sem erro no console (5.7s)
+  ok 35 [chromium-celular] › basico.spec.ts:27:5 › todos os botões de WhatsApp apontam para o número da VitaliTI (968ms)
+faixa=13041px soma=13041px cartoes=40 tela=393px
+faixa=14380px soma=14380px cartoes=40 tela=1280px
+  ok 34 [webkit-celular] › carrossel-clientes.spec.ts:38:7 › Carrossel de clientes › a faixa tem a largura da soma dos cartões (não a das fotos) (2.0s)
+  ok 33 [webkit-computador] › carrossel-clientes.spec.ts:38:7 › Carrossel de clientes › a faixa tem a largura da soma dos cartões (não a das fotos) (2.1s)
+  ok 37 [webkit-computador] › basico.spec.ts:18:5 › os links do menu levam a seções que existem (2.0s)
+  ok 38 [webkit-celular] › basico.spec.ts:18:5 › os links do menu levam a seções que existem (2.0s)
+  ok 39 [chromium-celular] › basico.spec.ts:34:5 › nada passa da largura da tela (1.9s)
+cobertura mínima: 94%; vazios: nenhum
+  ok 41 [webkit-computador] › carrossel-clientes.spec.ts:71:7 › Carrossel de clientes › sempre há cartões na tela em toda a volta da animação (2.2s)
+cobertura mínima: 93%; vazios: nenhum
+  ok 40 [webkit-celular] › carrossel-clientes.spec.ts:71:7 › Carrossel de clientes › sempre há cartões na tela em toda a volta da animação (2.4s)
+  ok 44 [webkit-celular] › basico.spec.ts:27:5 › todos os botões de WhatsApp apontam para o número da VitaliTI (1.8s)
+  ok 43 [webkit-computador] › basico.spec.ts:27:5 › todos os botões de WhatsApp apontam para o número da VitaliTI (1.8s)
+  ok 36 [chromium-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 360px (4.6s)
+  ok 42 [chromium-computador] › basico.spec.ts:6:5 › a página inicial abre sem erro no console (retry #1) (2.8s)
+  ok 48 [chromium-computador] › basico.spec.ts:18:5 › os links do menu levam a seções que existem (742ms)
+  ok 45 [webkit-celular] › basico.spec.ts:34:5 › nada passa da largura da tela (2.3s)
+  ok 46 [webkit-computador] › basico.spec.ts:34:5 › nada passa da largura da tela (2.3s)
+  ok 49 [chromium-computador] › basico.spec.ts:27:5 › todos os botões de WhatsApp apontam para o número da VitaliTI (1.1s)
+  ok 50 [chromium-computador] › basico.spec.ts:34:5 › nada passa da largura da tela (1.6s)
+  ok 47 [chromium-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 390px (4.1s)
+  ok 51 [chromium-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 768px (3.7s)
+  ok 52 [chromium-computador] › cortes.spec.ts:19:9 › Caça-cortes › página inicial pronta em 1440px (3.6s)
+  ok 53 [chromium-computador] › cortes.spec.ts:38:7 › Caça-cortes › tela carregando (dados segurados) em 390px (1.8s)
+
+
+  1) [chromium-computador] › basico.spec.ts:6:5 › a página inicial abre sem erro no console ────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+    [32m- Expected  - 1[39m
+    [31m+ Received  + 3[39m
+
+    [32m- Array [][39m
+    [31m+ Array [[39m
+    [31m+   "console: Failed to load resource: the server responded with a status of 404 ()",[39m
+    [31m+ ][39m
+        at C:\Apps\1 - Dev\Prog Soluções\1 - Clientes\VitaliTI\3 - Site\VitaliTI (repositório)\tests\basico.spec.ts:15:17)
+        at C:\Apps\1 - Dev\Prog Soluções\1 - Clientes\VitaliTI\3 - Site\VitaliTI (repositório)\tests\node_modules\playwright\lib\worker\workerMain.js:310:9)
+        at C:\Apps\1 - Dev\Prog Soluções\1 - Clientes\VitaliTI\3 - Site\VitaliTI (repositório)\tests\node_modules\playwright\lib\worker\testInfo.js:305:11)
+        at C:\Apps\1 - Dev\Prog Soluções\1 - Clientes\VitaliTI\3 - Site\VitaliTI (repositório)\tests\node_modules\playwright\lib\worker\workerMain.js:308:7)
+
+    Error Context: test-results\basico-a-página-inicial-abre-sem-erro-no-console-chromium-computador\error-context.md
+
+  1 flaky
+    [chromium-computador] › basico.spec.ts:6:5 › a página inicial abre sem erro no console ─────────
+  18 skipped
+  33 passed (25.9s)
